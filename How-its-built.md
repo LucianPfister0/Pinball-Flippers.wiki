@@ -15,3 +15,5 @@ There are two buttons that are able to take 250V and 3A. This is great for this 
 <br/>
 ## The circuit
 The circuit for this is very simple. The solenoids are in parallel with a flyback diode. The stripe of the diode is connected to the positive end of the solenoid node. The positive node is connected to 12V supply rail. The negative node of the solenoid is connected to the GND rail of the power supply. The button is connected in series between the solenoid negative node and the GND rail. Both flipper circuits are connected in parallel on the GND and 12V rails.
+<br/>
+![](https://github.com/LucianPfister0/Pinball-Flippers/blob/main/circuit.PNG)
